@@ -327,3 +327,13 @@ view('view.name', ['variable' => 'value'])
 {{-- Этого комментария не будет в итоговом HTML --}}
 ```
 
+## Подмена методов формы
+```blade
+<form action="{{ route('route.name') }}" method="post">
+    @csrf
+    @method('put')
+    
+    {{-- подключение полей формы --}}
+</form>
+```
+
